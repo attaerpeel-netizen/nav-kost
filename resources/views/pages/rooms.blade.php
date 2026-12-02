@@ -1,0 +1,14 @@
+@extends('layouts.app')
+@section('title', 'Pilihan & Harga Kamar')
+@section('content')
+<section class="page-hero"><div class="container"><span class="eyebrow">PILIH KAMAR NAV KOST</span><h1>Harga yang jelas,<br><em>pilihan yang pas.</em></h1><p>Tiga pilihan kamar untuk kebutuhan dan anggaran yang berbeda. Hubungi kami untuk mengecek ketersediaan dan detail kamar terkini.</p><a class="text-link page-hero-link" href="{{ route('gallery') }}">Lihat foto kamar yang tersedia <span>→</span></a></div></section>
+<section class="section room-section"><div class="container">
+    <div class="room-cards">
+        @foreach ([['Ekonomis','250.000','Pilihan sederhana untuk kebutuhan tinggal yang praktis.','± 3 × 3 m','Kasur single','Lemari pakaian','accent-sand'],['Standar','320.000','Ruang nyaman untuk beristirahat dan beraktivitas harian.','± 3 × 3 m','Kasur single','Lemari pakaian','accent-sage'],['Nyaman','335.000','Lebih leluasa untuk membuat ruang terasa seperti rumah.','± 3 × 3 m','Kasur single','Lemari pakaian','accent-blue']] as [$name,$price,$description,$size,$bed,$wardrobe,$tone])
+        <article class="room-card {{ $tone }}"><div class="room-content"><div class="room-tag">TIPE {{ strtoupper($name) }}</div><h2>{{ $name }}</h2><p>{{ $description }}</p><div class="room-rate"><strong>Rp {{ $price }}</strong><span>/ bulan</span></div><ul class="room-specs"><li><span>Perkiraan luas</span><strong>{{ $size }}</strong></li><li><span>Kasur</span><strong>{{ $bed }}</strong></li><li><span>Penyimpanan</span><strong>{{ $wardrobe }}</strong></li></ul><a class="button button-dark button-full" href="{{ $whatsapp('Halo, saya ingin bertanya tentang kamar tipe '.$name.' di Nav Kost Blitar (Rp '.$price.' per bulan). Apakah masih tersedia?') }}" target="_blank" rel="noopener noreferrer">Tanya kamar ini <span>↗</span></a></div></article>
+        @endforeach
+    </div>
+    <div class="info-callout"><span class="callout-mark">i</span><p><strong>Catatan untuk calon penghuni</strong><br>Ukuran dan perlengkapan di atas merupakan estimasi awal dan dapat berbeda antar kamar. Tanyakan detail aktual, biaya tambahan, deposit, serta ketentuan pembayaran sebelum melakukan pemesanan.</p></div>
+    <div class="comparison-wrap"><h2>Ringkasan pilihan</h2><div class="table-scroll"><table class="comparison-table"><thead><tr><th>Tipe</th><th>Harga / bulan</th><th>Estimasi luas</th><th>Perlengkapan dasar*</th></tr></thead><tbody><tr><td>Ekonomis</td><td>Rp 250.000</td><td>± 3 × 3 m</td><td>Kasur single, lemari</td></tr><tr><td>Standar</td><td>Rp 320.000</td><td>± 3 × 3 m</td><td>Kasur single, lemari</td></tr><tr><td>Nyaman</td><td>Rp 335.000</td><td>± 3 × 3 m</td><td>Kasur single, lemari</td></tr></tbody></table></div><small>*Perkiraan awal; mohon konfirmasi kembali untuk kamar yang tersedia.</small></div>
+</div></section>
+@endsection

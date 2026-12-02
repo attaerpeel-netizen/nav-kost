@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" role="img" aria-labelledby="title">
+  <title id="title">Nav Kost</title>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M47 54 90 19l43 35"/>
+    <path d="M57 49v37h66V49"/>
+    <path d="M81 86V62h18v24"/>
+    <path d="M70 57h.5M110 57h.5"/>
+  </g>
+  <text x="90" y="115" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="1.1" text-anchor="middle">Nav Kost</text>
+</svg>
