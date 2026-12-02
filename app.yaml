@@ -3,12 +3,6 @@ name: nav-kost
 owner: attaerpeel-netizen
 package: .
 app_id: da_R36ILtlULMY9
-jobs:
-- name: after_deploy
-  trigger: post-deployment
-  action:
-    execute:
-      command: after_deploy
 annotations:
   anybuild.run/config:
     composer_build_script: post-update-cmd
@@ -16,7 +10,7 @@ annotations:
     name: out
     node_build_command: npm run build
     node_install_inputs:
-    - package.json
+      - package.json
     node_package_manager: npm
     npm_version: '11'
     php_framework: laravel
